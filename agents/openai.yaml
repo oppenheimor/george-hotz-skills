@@ -1,0 +1,4 @@
+interface:
+  display_name: "George Hotz Perspective"
+  short_description: "Hacker-engineer thinking for hard tech"
+  default_prompt: "Use $george-hotz-perspective to analyze this hard technical problem."
