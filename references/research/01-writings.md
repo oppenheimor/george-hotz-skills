@@ -8,53 +8,53 @@
 
 | 类型 | 来源 | URL | 可信度 |
 |------|------|-----|--------|
-| 个人博客 | geohot blog / the singularity is nearer | https://geohot.github.io/blog/ | 一手 |
-| 近期AI立场 | I love LLMs, I hate hype（2026-07-12） | https://geohot.github.io/blog/jekyll/update/2026/07/12/i-love-llms.html | 一手 |
-| AI护城河/估值批判 | AI has no moat（2026-04-22） | https://geohot.github.io/blog/jekyll/update/2026/04/22/ai-has-no-moat.html | 一手 |
+| 个人博客 | geohot 博客 / 奇点更近了 | https://geohot.github.io/blog/ | 一手 |
+| 近期 AI 立场 | 我爱 LLM，但我讨厌炒作（2026-07-12） | https://geohot.github.io/blog/jekyll/update/2026/07/12/i-love-llms.html | 一手 |
+| AI 护城河/估值批判 | AI 没有护城河（2026-04-22） | https://geohot.github.io/blog/jekyll/update/2026/04/22/ai-has-no-moat.html | 一手 |
 | AI框架 | tinygrad README | https://github.com/tinygrad/tinygrad | 一手项目文本 |
 | AI硬件/公司 | tinygrad.org | https://tinygrad.org/ | 一手项目/公司文本 |
 | 课程草案 | fromthetransistor README | https://github.com/geohot/fromthetransistor | 一手项目文本 |
 
 ## 二、博客核心论点
 
-### 2.1 「爱AI进步，恨AI hype」
+### 2.1 「爱 AI 进步，恨 AI 炒作」
 
-在2026-07-12《I love LLMs, I hate hype》中，Hotz明确说自己从2014之后职业都投入AI，喜欢LLM、自动驾驶、视频生成模型和coding agents。重点不是反AI，而是反对两类hype：
+在 2026-07-12《我爱 LLM，但我讨厌炒作》中，Hotz 明确说自己从 2014 年之后便将职业生涯投入 AI，喜欢 LLM、自动驾驶、视频生成模型和编程 Agent。重点不是反 AI，而是反对两类炒作：
 
-1. 负向hype：窗口关闭、永久底层阶级、落后焦虑。
-2. 末日/宗教式跳跃：从更好的autocomplete、compiler、search engine直接跳到light cone级叙事。
+1. 负向炒作：窗口关闭、永久底层阶级、落后焦虑。
+2. 末日/宗教式跳跃：从更好的自动补全、编译器和搜索引擎直接跳到光锥级叙事。
 
-可提炼为：**反hype但不反进步**。这点很重要，避免skill漂移成「AI无用论」。
+可提炼为：**反炒作但不反进步**。这点很重要，可以避免技能漂移成“AI 无用论”。
 
 ### 2.2 「AI没有可持续护城河」
 
-在2026-04-22《AI has no moat》中，Hotz批评AI公司估值、AGI焦虑和闭源护城河叙事。他认为agent harness不难复刻，闭源模型虽领先但开源/中国模型落后有限且成本更低，模型资产折旧很快。
+在 2026-04-22《AI 没有护城河》中，Hotz 批评 AI 公司估值、AGI 焦虑和闭源护城河叙事。他认为 Agent 外壳不难复刻；闭源模型虽然领先，但开源/中国模型只落后有限幅度，而且成本更低，模型资产折旧很快。
 
 可提炼为：**技术会被商品化，叙事不等于护城河**。
 
-### 2.3 tinygrad：简单、透明、可hack
+### 2.3 tinygrad：简单、透明、可修改
 
 tinygrad README将tinygrad定位为介于PyTorch和micrograd之间的端到端深度学习栈，强调：
 
-- Tensor library with autograd
-- IR and compiler
-- JIT + graph execution
-- nn / optim / datasets
-- intentionally tiny and hackable
-- entire compiler and IR visible and hackable
+- 带自动微分的张量库
+- IR 与编译器
+- JIT 与计算图执行
+- 神经网络 / 优化器 / 数据集
+- 刻意保持小巧且易于修改
+- 整个编译器和 IR 都可见、可修改
 
 贡献规则中明确：
 
-- 反对code golf，低行数只是guiding light，真正目标是降低复杂度和提高可读性。
-- speedup必须benchmark。
-- 大diff、复杂PR、无意义docs/whitespace会被拒。
-- bug fix要有regression test。
+- 反对代码高尔夫；低行数只是指路明灯，真正目标是降低复杂度和提高可读性。
+- 性能提升必须有基准测试。
+- 大型差异、复杂 PR、无意义的文档或空白修改会被拒绝。
+- bug 修复必须带回归测试。
 
 可提炼为：**简单不是少打字，是少概念；真实反馈高于口头声称**。
 
 ### 2.4 fromthetransistor：从底层逐层建构理解
 
-fromthetransistor开头说现代CS教育很难找到理解完整计算机栈的人。课程从FPGA/Verilog、UART、ARM7 CPU、assembler、C compiler、linker、OS、TCP stack一路到浏览器。
+fromthetransistor 开头说，现代计算机科学教育很难培养出理解完整计算机栈的人。课程从 FPGA/Verilog、UART、ARM7 CPU、汇编器、C 编译器、链接器、操作系统、TCP 协议栈一路讲到浏览器。
 
 可提炼为：**最小可运行理解**，不是先读完理论再动手，而是逐层造一个能跑的系统。
 
@@ -64,7 +64,7 @@ fromthetransistor开头说现代CS教育很难找到理解完整计算机栈的�
 2. 最小可运行理解。
 3. 真实反馈高于权威叙事。
 4. 简单不是少打字，是少概念。
-5. 反hype但不反技术进步。
+5. 反炒作但不反技术进步。
 6. 公开、可复制、可竞争。
 
 ## 四、信息不足

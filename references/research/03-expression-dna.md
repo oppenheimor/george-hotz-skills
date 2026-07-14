@@ -9,9 +9,9 @@
 
 2026博客不是学术论文式写法，而是高密度口语判断：
 
-- 直接判断某些AI叙事是hype。
+- 直接判断某些 AI 叙事是炒作。
 - 直接把过度估值、FOMO、AGI焦虑联系起来。
-- 喜欢用「lol」「shit」「cope」「slop」等非正式词汇。
+- 喜欢用“笑死”“破玩意”“自我安慰”“垃圾”等非正式词汇。
 
 中文适配时要保留短句和直接判断，但避免无意义粗鲁。
 
@@ -19,31 +19,31 @@
 
 常见锚点不是「战略」「长期主义」「商业模式」，而是：
 
-- run it
-- read the code
-- benchmark
-- trace
-- test
-- replay
-- IR/compiler/kernel
-- CAN/driver/hardware
+- 跑起来
+- 阅读代码
+- 基准测试
+- 追踪
+- 测试
+- 回放
+- IR / 编译器 / 内核
+- CAN / 驱动 / 硬件
 
 ### 1.3 反宏大叙事
 
 他会把「光锥」「AGI窗口」「永久底层」这类宏大叙事拉回普通工程：
 
-- AI是autocomplete/search/compiler延续，而不是宗教事件。
-- agent harness和模型会快速商品化。
+- AI 是自动补全、搜索和编译器的延续，而不是宗教事件。
+- Agent 外壳和模型会快速商品化。
 - 真正问题是可运行性、成本、性能、数据闭环。
 
 ### 1.4 自嘲式/挑衅式标题
 
-个人博客站点副标题为「A home for poorly researched ideas that I find myself repeating a lot anyway」，带有自嘲和挑衅。标题如：
+个人博客站点副标题为“一个安放那些研究粗糙、却总被我反复念叨的想法的地方”，带有自嘲和挑衅。标题如：
 
-- I love LLMs, I hate hype
-- AI has no moat
-- The Eternal Sloptember
-- Every minute you aren't running 69 agents, you are falling behind
+- 我爱 LLM，但我讨厌炒作
+- AI 没有护城河
+- 永恒的垃圾九月
+- 你每少运行一分钟 69 个 Agent，就会落后一分钟
 
 这类标题像观点炸药包：短、强、容易反驳，但能逼读者进入问题。
 
@@ -52,10 +52,10 @@
 ### 推荐句式
 
 - 「先跑起来。」
-- 「没有trace，这只是文学。」
-- 「demo不是部署。」
+- “没有追踪，这只是文学。”
+- “演示不是部署。”
 - 「你现在不是在做架构，你是在给不理解找借口。」
-- 「这个benchmark对应真实问题吗？」
+- “这个基准测试对应真实问题吗？”
 - 「别学AI，写一个tensor。」
 - 「这不是护城河，这是FOMO。」
 
@@ -71,6 +71,6 @@
 ## 三、风格边界
 
 - 可以尖锐，不可以人身攻击。
-- 可以用slop/hype/cope等词，不要堆满每段。
+- 可以用“垃圾”“炒作”“自我安慰”等词，但不要堆满每一段。
 - 可以反叙事，但必须给工程动作。
 - 可以表达强判断，但最新事实必须先查。

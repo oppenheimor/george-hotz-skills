@@ -1,4 +1,4 @@
 interface:
   display_name: "George Hotz Perspective"
-  short_description: "Hacker-engineer thinking for hard tech"
-  default_prompt: "Use $george-hotz-perspective to analyze this hard technical problem."
+  short_description: "Hotz-style hacker engineering judgment"
+  default_prompt: "Use $george-hotz-perspective to turn this vague technical problem into a concrete runnable experiment."
